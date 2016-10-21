@@ -11,7 +11,9 @@ Phase 1: Planning
 3.[Market segments](https://github.com/bhargav15/Industrail-project/wiki/_new)
 
 4.Product platform and architecture
-5.Assessment of new technologies
+
+5.[Assessment of new Technologies](https://github.com/bhargav15/Industrail-project/wiki/Assessment-of-new-Technologies)
+
 6.Identification of production constraints
 7.Setting supply chain constraints
 
