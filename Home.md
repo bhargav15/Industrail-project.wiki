@@ -34,6 +34,7 @@
 6.Development of industrial design concepts
 
 7.Building and development of experimental prototypes
+
 8.Setting up of final specifications
 
 9.Estimation of manufacturing costs
@@ -43,25 +44,43 @@
 
 **Phase 3:** System-level design
 
-Develop plan for production options and extended product family if required
-Generate alternative product architectures
-Define major subsystems and interfaces
-Refine industrial design
-Identify suppliers for key components
-Perform make-buy analysis
-Define final assembly scheme
+
+1.Develop plan for production options and extended product family if required
+
+2.Generate alternative product architectures
+
+3.Define major subsystems and interfaces
+
+4.Refine industrial design
+
+5.Identify suppliers for key components
+
+6.Perform make-buy analysis
+
+7.Define final assembly scheme
+
 
 **Phase 4:** Detailed design
 
-Develop marketing plan
-Design for X
-Define part geometry
-Choose materials
-Assign tolerances
-Complete industrial design control documentation
-Define piece production processes
-Design tooling
-Define quality assurance processes
-Begin procurement of tooling
-Approved embodiment design
+1.Develop marketing plan
+
+2.Design for X
+
+3.Define part geometry
+
+4.Choose materials
+
+5.Assign tolerances
+
+6.Complete industrial design control documentation
+
+7.Define piece production processes
+
+8.Design tooling
+
+9.Define quality assurance processes
+
+10.Begin procurement of tooling
+
+11.Approved embodiment design
 
