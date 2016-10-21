@@ -1,9 +1,9 @@
-Welcome to the Industrial-project wiki!
+**Welcome to the Industrial-project wiki!**
 
-ED process
+**ED process**
 
-Phase 1: Planning
-
+**Phase 1:**  Planning 
+ 
 1.[Mission statement](https://github.com/bhargav15/Industrail-project/wiki/Mission-statement)
 
 2.[Articulation of market opportunities](https://github.com/bhargav15/Industrail-project/wiki/Articulation-Of-Market-Opportunity)
@@ -14,7 +14,8 @@ Phase 1: Planning
 
 5.[Assessment of new Technologies](https://github.com/bhargav15/Industrail-project/wiki/Assessment-of-new-Technologies)
 
-6.Identification of production constraints
+6.[Identification of production constraints](https://github.com/bhargav15/Industrail-project/wiki/Identification-of-production-constraints)
+
 7.Setting supply chain constraints
 
 Phase 2: Concept development
