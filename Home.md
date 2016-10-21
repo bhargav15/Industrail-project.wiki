@@ -8,7 +8,8 @@ Phase 1: Planning
 
 2.[Articulation of market opportunities](https://github.com/bhargav15/Industrail-project/wiki/Articulation-Of-Market-Opportunity)
 
-3.Market segments
+3.[Market segments](https://github.com/bhargav15/Industrail-project/wiki/_new)
+
 4.Product platform and architecture
 5.Assessment of new technologies
 6.Identification of production constraints
