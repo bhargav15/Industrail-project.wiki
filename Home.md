@@ -1,15 +1,17 @@
-Welcome to the Industrail-project wiki!
+Welcome to the Industrial-project wiki!
 
 ED process
 
 Phase 1: Planning
 
-    Articulation of market opportunity
-    Market segments
-    Product platform and architecture
-    Assessment of new technologies
-    Identification of production constraints
-    Setting supply chain constraints
+1.[Mission statement](https://github.com/bhargav15/Industrail-project/wiki/Mission-statement)
+
+2.Articulation of market opportunity
+3.Market segments
+4.Product platform and architecture
+5.Assessment of new technologies
+6.Identification of production constraints
+7.Setting supply chain constraints
 
 Phase 2: Concept development
 
