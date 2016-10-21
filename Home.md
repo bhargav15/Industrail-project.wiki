@@ -21,7 +21,8 @@
 
 **Phase 2:** Concept development
 
-Customer needs
+1.[Customer Requirements](https://github.com/bhargav15/Industrail-project/wiki/Customer-needs)
+
 Identification of lead users
 Identification of competitive product
 Target specifications
