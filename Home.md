@@ -16,42 +16,43 @@
 
 6.[Identification of production constraints](https://github.com/bhargav15/Industrail-project/wiki/Identification-of-production-constraints)
 
-7.Setting supply chain constraints
+7.[Setting supply chain constraints](https://github.com/bhargav15/Industrail-project/wiki/Setting-supply-chain-constraints)
 
-Phase 2: Concept development
 
-    Customer needs
-    Identification of lead users
-    Identification of competitive product
-    Target specifications
-    Investigation of feasibility of product concepts
-    Development of industrial design concepts
-    Building and development of experimental prototypes
-    Setting up of final specifications
-    Estimation of manufacturing costs
-    Assessment of production feasibility
+**Phase 2:** Concept development
 
-Phase 3: System-level design
+Customer needs
+Identification of lead users
+Identification of competitive product
+Target specifications
+Investigation of feasibility of product concepts
+Development of industrial design concepts
+Building and development of experimental prototypes
+Setting up of final specifications
+Estimation of manufacturing costs
+Assessment of production feasibility
 
-    Develop plan for production options and extended product family if required
-    Generate alternative product architectures
-    Define major subsystems and interfaces
-    Refine industrial design
-    Identify suppliers for key components
-    Perform make-buy analysis
-    Define final assembly scheme
+**Phase 3:** System-level design
 
-Phase 4: Detailed design
+Develop plan for production options and extended product family if required
+Generate alternative product architectures
+Define major subsystems and interfaces
+Refine industrial design
+Identify suppliers for key components
+Perform make-buy analysis
+Define final assembly scheme
 
-    Develop marketing plan
-    Design for X
-    Define part geometry
-    Choose materials
-    Assign tolerances
-    Complete industrial design control documentation
-    Define piece production processes
-    Design tooling
-    Define quality assurance processes
-    Begin procurement of tooling
-    Approved embodiment design
+**Phase 4:** Detailed design
+
+Develop marketing plan
+Design for X
+Define part geometry
+Choose materials
+Assign tolerances
+Complete industrial design control documentation
+Define piece production processes
+Design tooling
+Define quality assurance processes
+Begin procurement of tooling
+Approved embodiment design
 
