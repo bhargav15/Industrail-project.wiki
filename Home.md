@@ -25,7 +25,7 @@
 
 2.Identification of lead users
 
-3.Identification of competitive product
+3.[Identification of lead users](https://github.com/bhargav15/Industrail-project/wiki/Identification-of-lead-users)
 
 4.Target specifications
 
