@@ -23,15 +23,23 @@
 
 1.[Customer Requirements](https://github.com/bhargav15/Industrail-project/wiki/Customer-needs)
 
-Identification of lead users
-Identification of competitive product
-Target specifications
-Investigation of feasibility of product concepts
-Development of industrial design concepts
-Building and development of experimental prototypes
-Setting up of final specifications
-Estimation of manufacturing costs
-Assessment of production feasibility
+2.Identification of lead users
+
+3.Identification of competitive product
+
+4.Target specifications
+
+5.Investigation of feasibility of product concepts
+
+6.Development of industrial design concepts
+
+7.Building and development of experimental prototypes
+8.Setting up of final specifications
+
+9.Estimation of manufacturing costs
+
+10.Assessment of production feasibility
+
 
 **Phase 3:** System-level design
 
