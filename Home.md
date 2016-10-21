@@ -4,7 +4,6 @@ ED process
 
 Phase 1: Planning
 
-    Mission statement
     Articulation of market opportunity
     Market segments
     Product platform and architecture
