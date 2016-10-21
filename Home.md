@@ -23,9 +23,9 @@
 
 1.[Customer Requirements](https://github.com/bhargav15/Industrail-project/wiki/Customer-needs)
 
-2.Identification of lead users
+2.[Identification of lead users](https://github.com/bhargav15/Industrail-project/wiki/Identification-of-lead-users)
 
-3.[Identification of lead users](https://github.com/bhargav15/Industrail-project/wiki/Identification-of-lead-users)
+3.[Identification of competitive products](https://github.com/bhargav15/Industrail-project/wiki/Identification-of-competitive-products)
 
 4.Target specifications
 
