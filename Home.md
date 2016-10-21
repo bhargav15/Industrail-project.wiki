@@ -6,7 +6,8 @@ Phase 1: Planning
 
 1.[Mission statement](https://github.com/bhargav15/Industrail-project/wiki/Mission-statement)
 
-2.Articulation of market opportunity
+2.[Articulation of market opportunities](https://github.com/bhargav15/Industrail-project/wiki/Articulation-Of-Market-Opportunity)
+
 3.Market segments
 4.Product platform and architecture
 5.Assessment of new technologies
