@@ -10,7 +10,7 @@
 
 3.[Market segments](https://github.com/bhargav15/Industrail-project/wiki/_new)
 
-4.Product platform and architecture
+4.[Product platform and architecture](https://github.com/bhargav15/Industrail-project/wiki/Product-Architecture)
 
 5.[Assessment of new Technologies](https://github.com/bhargav15/Industrail-project/wiki/Assessment-of-new-Technologies)
 
