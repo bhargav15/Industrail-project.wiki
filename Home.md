@@ -27,7 +27,7 @@
 
 3.[Identification of competitive products](https://github.com/bhargav15/Industrail-project/wiki/Identification-of-competitive-products)
 
-4.Target specifications
+4.[Target specifications](https://github.com/bhargav15/Industrail-project/wiki/Target-specifications)
 
 5.Investigation of feasibility of product concepts
 
