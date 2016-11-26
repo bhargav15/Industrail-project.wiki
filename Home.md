@@ -29,7 +29,7 @@
 
 4.[Target specifications](https://github.com/bhargav15/Industrail-project/wiki/Target-specifications)
 
-5.Investigation of feasibility of product concepts
+5.[Investigation of feasibility of concepts](https://github.com/bhargav15/Industrail-project/wiki/Investigation-of-feasibillty-of-production)
 
 6.Development of industrial design concepts
 
